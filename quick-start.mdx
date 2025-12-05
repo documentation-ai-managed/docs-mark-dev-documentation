@@ -1,0 +1,100 @@
+---
+title: Quick Start
+description: Step-by-step guide to getting started with Mark Dev Documentation
+---
+
+## Overview
+
+This quick start guide will walk you through setting up your first documentation project in Mark Dev Documentation. Follow these steps to have your documentation up and running in minutes.
+
+<Callout kind="tip">
+  Before starting, ensure you have a Mark Dev account. Sign up at markdev.com if you haven't already.
+</Callout>
+
+<Steps>
+  <Step title="Create Account" icon="user-plus">
+    Visit markdev.com and click "Get Started" to create your account.
+  </Step>
+  <Step title="Verify Email" icon="mail">
+    Check your email for a verification link and confirm your account.
+  </Step>
+  <Step title="Access Dashboard" icon="layout-dashboard">
+    Log in to your dashboard where you'll manage all your documentation.
+  </Step>
+  <Step title="Create Project" icon="folder-plus">
+    Click "New Project" and give your documentation project a name.
+  </Step>
+  <Step title="Import Documentation" icon="upload">
+    Upload existing docs or start with our templates.
+  </Step>
+  <Step title="Customize Settings" icon="settings">
+    Configure your project's appearance and access controls.
+  </Step>
+  <Step title="Publish" icon="send">
+    Make your documentation live and share the link.
+  </Step>
+</Steps>
+
+## Installation Options
+
+<Tabs>
+  <Tab title="Web Interface" icon="globe">
+    Use our web-based editor for the easiest setup.
+  </Tab>
+  <Tab title="CLI Tool" icon="terminal">
+    For advanced users, install our CLI for local development.
+  </Tab>
+  <Tab title="API Integration" icon="code">
+    Integrate directly with your existing workflows.
+  </Tab>
+</Tabs>
+
+## CLI Installation
+
+If you prefer working locally, install our CLI tool:
+
+<CodeGroup tabs="npm,yarn">
+  ```bash
+npm install -g @markdev/cli
+  ```
+  ```bash
+yarn global add @markdev/cli
+  ```
+</CodeGroup>
+
+## First Project Creation
+
+After installation, create your first project:
+
+```bash
+markdev init my-docs
+cd my-docs
+markdev login
+```
+
+## Authentication Setup
+
+<Expandable title="Configure API Access" default-open="false">
+  Generate an API key from your dashboard settings and configure it for CLI usage.
+</Expandable>
+
+<ExpandableGroup>
+  <Expandable title="What permissions do I need?" default-open="false">
+    Basic read/write permissions are sufficient for most documentation tasks.
+  </Expandable>
+  <Expandable title="How do I rotate API keys?" default-open="false">
+    Visit your account settings and generate a new key, then update your configuration.
+  </Expandable>
+</ExpandableGroup>
+
+## Troubleshooting
+
+<Callout kind="alert">
+  If you encounter issues during setup, check our troubleshooting guide or contact support.
+</Callout>
+
+Common issues include network connectivity problems or incorrect API key configuration. Ensure your firewall allows connections to api.markdev.com.
+
+## Next Steps
+
+Once your project is set up, explore our advanced features like webhooks, custom domains, and team collaboration. Visit the customization guide for more options.

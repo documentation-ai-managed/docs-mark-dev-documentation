@@ -1,0 +1,116 @@
+---
+title: Customization
+description: Tailor Mark Dev Documentation to match your brand and workflow
+---
+
+## Branding Options
+
+Customize the appearance of your documentation to match your brand identity and improve user experience.
+
+<Columns cols={3}>
+  <Card title="Themes" icon="palette" href="#themes">
+    Choose from pre-built themes or create custom ones.
+  </Card>
+  <Card title="Colors" icon="droplet" href="#colors">
+    Customize color schemes and accent colors.
+  </Card>
+  <Card title="Logos" icon="image" href="#logos">
+    Add your company logo and branding elements.
+  </Card>
+</Columns>
+
+## Theme Configuration
+
+<Tabs>
+  <Tab title="Light Theme" icon="sun">
+    Clean, professional appearance for daytime use.
+  </Tab>
+  <Tab title="Dark Theme" icon="moon">
+    Easy on the eyes for extended reading sessions.
+  </Tab>
+  <Tab title="Auto Theme" icon="monitor">
+    Automatically switch based on user preferences.
+  </Tab>
+</Tabs>
+
+## Custom CSS
+
+For advanced customization, inject your own CSS styles:
+
+```css
+/* Custom styles for Mark Dev Documentation */
+.doc-header {
+  background-color: #3B82F6;
+  color: white;
+}
+
+.code-block {
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+```
+
+<Callout kind="tip">
+  Use CSS custom properties to maintain consistency across themes.
+</Callout>
+
+## Layout Options
+
+<Expandable title="Sidebar Configuration" default-open="false">
+  Customize sidebar width, collapsible sections, and navigation hierarchy.
+</Expandable>
+
+<Expandable title="Header Customization" default-open="false">
+  Add custom header elements, navigation links, and call-to-action buttons.
+</Expandable>
+
+## Integration Settings
+
+<Steps>
+  <Step title="Webhooks" icon="webhook">
+    Set up webhooks for real-time notifications.
+  </Step>
+  <Step title="API Access" icon="code">
+    Configure API access and permissions.
+  </Step>
+  <Step title="Third-party Tools" icon="plug">
+    Integrate with Slack, GitHub, and other tools.
+  </Step>
+</Steps>
+
+## Code Examples
+
+Here's how to customize your documentation programmatically:
+
+```javascript
+// Update theme settings
+const themeConfig = {
+  primaryColor: '#3B82F6',
+  fontFamily: 'Inter, sans-serif',
+  borderRadius: '8px'
+};
+
+await fetch('/api/v1/settings/theme', {
+  method: 'PUT',
+  headers: {
+    'Content-Type': 'application/json',
+    'Authorization': `Bearer ${apiKey}`
+  },
+  body: JSON.stringify(themeConfig)
+});
+```
+
+## Advanced Features
+
+<ExpandableGroup>
+  <Expandable title="Custom Domains" default-open="false">
+    Use your own domain for professional documentation sites.
+  </Expandable>
+  <Expandable title="SEO Optimization" default-open="false">
+    Configure meta tags, sitemaps, and search engine optimization.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="success">
+  Customization changes take effect immediately across all your documentation.
+</Callout>

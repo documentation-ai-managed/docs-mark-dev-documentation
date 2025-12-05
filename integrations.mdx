@@ -1,0 +1,134 @@
+---
+title: Integrations
+description: Connect Mark Dev Documentation with your favorite tools and platforms
+---
+
+## Supported Integrations
+
+Mark Dev Documentation integrates seamlessly with popular development tools to streamline your workflow.
+
+<Columns cols={3}>
+  <Card title="GitHub" icon="github" href="#github">
+    Sync documentation with your GitHub repositories.
+  </Card>
+  <Card title="Slack" icon="message-square" href="#slack">
+    Get notifications and collaborate in Slack.
+  </Card>
+  <Card title="Jira" icon="check-square" href="#jira">
+    Link documentation to Jira tickets and projects.
+  </Card>
+</Columns>
+
+## GitHub Integration
+
+<Steps>
+  <Step title="Connect Repository" icon="git-branch">
+    Link your GitHub repository to your documentation project.
+  </Step>
+  <Step title="Configure Webhooks" icon="webhook">
+    Set up webhooks for automatic documentation updates.
+  </Step>
+  <Step title="Sync Content" icon="refresh-cw">
+    Pull README files and documentation from GitHub.
+  </Step>
+</Steps>
+
+### GitHub Webhook Setup
+
+```javascript
+const webhookUrl = 'https://api.markdev.com/webhooks/github';
+const githubConfig = {
+  url: webhookUrl,
+  content_type: 'json',
+  events: ['push', 'pull_request']
+};
+
+await fetch(`https://api.github.com/repos/${owner}/${repo}/hooks`, {
+  method: 'POST',
+  headers: {
+    'Authorization': `token ${githubToken}`,
+    'Content-Type': 'application/json'
+  },
+  body: JSON.stringify(githubConfig)
+});
+```
+
+## Slack Notifications
+
+<Tabs>
+  <Tab title="Channel Integration" icon="hash">
+    Send notifications to specific Slack channels.
+  </Tab>
+  <Tab title="Direct Messages" icon="user">
+    Receive personal notifications for important updates.
+  </Tab>
+  <Tab title="Slash Commands" icon="terminal">
+    Use Slack commands to interact with documentation.
+  </Tab>
+</Tabs>
+
+<Callout kind="info">
+  Slack integration requires a Slack app with appropriate permissions.
+</Callout>
+
+## API Integration Examples
+
+<CodeGroup tabs="cURL,Python">
+  ```bash
+curl -X POST https://api.markdev.com/v1/integrations/slack \
+  -H "Authorization: Bearer $API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "webhook_url": "https://hooks.slack.com/services/...",
+    "channel": "#docs-updates"
+  }'
+  ```
+  ```python
+import requests
+
+response = requests.post(
+    'https://api.markdev.com/v1/integrations/slack',
+    headers={
+        'Authorization': f'Bearer {api_key}',
+        'Content-Type': 'application/json'
+    },
+    json={
+        'webhook_url': 'https://hooks.slack.com/services/...',
+        'channel': '#docs-updates'
+    }
+)
+
+print(response.json())
+  ```
+</CodeGroup>
+
+## Webhook Configuration
+
+<Expandable title="Custom Webhooks" default-open="false">
+  Set up custom webhooks to trigger actions when documentation changes.
+</Expandable>
+
+<ExpandableGroup>
+  <Expandable title="Event Types" default-open="false">
+    Choose from document created, updated, deleted, and published events.
+  </Expandable>
+  <Expandable title="Retry Logic" default-open="false">
+    Automatic retries for failed webhook deliveries.
+  </Expandable>
+</ExpandableGroup>
+
+## Third-Party Tools
+
+<Expandable title="CI/CD Integration" default-open="false">
+  Integrate with Jenkins, GitLab CI, and other CI/CD platforms for automated documentation deployment.
+</Expandable>
+
+<Callout kind="tip">
+  Most integrations can be set up through the Integrations section in your dashboard.
+</Callout>
+
+## Troubleshooting
+
+<Expandable title="Common Issues" default-open="false">
+  Check webhook URLs, API keys, and permissions if integrations fail to connect.
+</Expandable>

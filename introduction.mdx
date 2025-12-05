@@ -1,0 +1,85 @@
+---
+title: Introduction
+description: Overview of Mark Dev Documentation and its core capabilities
+---
+
+## Getting Started
+
+Mark Dev Documentation provides a powerful platform for organizing and managing all your project documentation in one centralized space. Whether you're building APIs, creating developer guides, or maintaining technical documentation, our platform offers intuitive tools to streamline your workflow. Get started quickly with our comprehensive features designed for modern development teams.
+
+<Columns cols={3}>
+  <Card title="Quick Start" icon="rocket" href="/quick-start">
+    Begin your journey with step-by-step setup instructions.
+  </Card>
+  <Card title="Authentication" icon="key" href="/authentication">
+    Learn how to securely authenticate with our API.
+  </Card>
+  <Card title="Customization" icon="settings" href="/customization">
+    Tailor the documentation experience to your needs.
+  </Card>
+</Columns>
+
+## Key Features
+
+Our documentation platform includes robust features to enhance your developer experience. From real-time collaboration to advanced search capabilities, we provide everything you need to create comprehensive and accessible documentation.
+
+<Callout kind="info">
+  All plans include unlimited documentation storage and full API access.
+</Callout>
+
+## Use Cases
+
+<Tabs>
+  <Tab title="API Documentation" icon="code">
+    Generate and maintain API references with automatic OpenAPI integration.
+  </Tab>
+  <Tab title="Developer Guides" icon="book-open">
+    Create interactive tutorials and onboarding materials.
+  </Tab>
+  <Tab title="Knowledge Base" icon="database">
+    Build comprehensive knowledge bases for your teams.
+  </Tab>
+</Tabs>
+
+## Getting Help
+
+<Expandable title="Need assistance?" default-open="false">
+  Our support team is available 24/7 to help you get the most out of Mark Dev Documentation. Visit our help center or contact support directly.
+</Expandable>
+
+<Steps>
+  <Step title="Sign Up" icon="user-plus">
+    Create your account at markdev.com/signup.
+  </Step>
+  <Step title="Create Project" icon="folder-plus">
+    Set up your first documentation project.
+  </Step>
+  <Step title="Import Docs" icon="upload">
+    Import existing documentation or start fresh.
+  </Step>
+  <Step title="Customize" icon="palette">
+    Tailor the appearance and functionality.
+  </Step>
+  <Step title="Publish" icon="send">
+    Share your documentation with your audience.
+  </Step>
+</Steps>
+
+## Code Example
+
+Here's a simple example of how to authenticate with our API using JavaScript:
+
+```javascript
+const apiKey = 'your-api-key';
+const response = await fetch('https://api.markdev.com/v1/docs', {
+  headers: {
+    'Authorization': `Bearer ${apiKey}`,
+    'Content-Type': 'application/json'
+  }
+});
+
+const docs = await response.json();
+console.log(docs);
+```
+
+This platform is designed to grow with your documentation needs, from small projects to enterprise-scale deployments.
